@@ -1,0 +1,29 @@
+[project]
+name = "claude-code-chatgpt-shim"
+version = "0.1.0"
+description = "Local Anthropic-compatible shim for Claude Code backed by LiteLLM ChatGPT subscription providers."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.120.1,<0.122",
+  "httpx>=0.28,<0.29",
+  "pydantic>=2.11,<3",
+  "pydantic-settings>=2.10,<3",
+  "uvicorn[standard]>=0.38,<0.39",
+  "litellm[proxy]==1.83.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.4,<9",
+  "pytest-asyncio>=1.1,<2",
+  "respx>=0.22,<0.23",
+  "httpx-sse>=0.4,<0.5",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

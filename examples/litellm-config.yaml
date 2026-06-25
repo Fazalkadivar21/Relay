@@ -1,0 +1,19 @@
+model_list:
+  - model_name: chatgpt-opus
+    litellm_params:
+      model: chatgpt/gpt-5.5
+      supports_system_message: false
+    model_info:
+      mode: responses
+  - model_name: chatgpt-sonnet
+    litellm_params:
+      model: chatgpt/gpt-5.5
+      supports_system_message: false
+    model_info:
+      mode: responses
+  - model_name: chatgpt-haiku
+    litellm_params:
+      model: chatgpt/gpt-5.5
+      supports_system_message: false
+    model_info:
+      mode: responses
